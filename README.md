@@ -2,7 +2,8 @@
 
 **Hang out Without the noise.**
 
-Jynx is discord but without all the simple features being paid. This is the Windows app.
+Jynx is discord but without all the simple features being paid. 
+This is the Windows app.
 
 Website: https://jynx.figma.site
 
