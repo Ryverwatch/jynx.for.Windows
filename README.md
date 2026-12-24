@@ -1,6 +1,6 @@
 # Jynx for Windows
 
-**Your school. Your conversations.**
+**Hang out Without the noise.**
 
 Jynx is for chatting with your friends at school. This is the Windows app.
 
@@ -44,4 +44,4 @@ publishes them on the **latest** release:
 
 Settings and login data are stored in `%LOCALAPPDATA%\Jynx`, separate from the program file.
 
-**Your school. Your conversations.**
+**Hang out Without the noise.**
